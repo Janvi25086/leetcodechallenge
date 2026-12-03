@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0038-count-and-say](https://github.com/Janvi25086/leetcodechallenge/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/Janvi25086/leetcodechallenge/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0065-valid-number) |
 | [0071-simplify-path](https://github.com/Janvi25086/leetcodechallenge/tree/master/0071-simplify-path) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
