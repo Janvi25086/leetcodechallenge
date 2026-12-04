@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/Janvi25086/leetcodechallenge/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
+| [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/Janvi25086/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
+| [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Trie
 |  |
 | ------- |
@@ -84,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/Janvi25086/leetcodechallenge/tree/master/0071-simplify-path) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 <!---LeetCode Topics End-->
