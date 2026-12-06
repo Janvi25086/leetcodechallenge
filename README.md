@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/Janvi25086/leetcodechallenge/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/Janvi25086/leetcodechallenge/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/Janvi25086/leetcodechallenge/tree/master/0087-scramble-string) |
+| [0091-decode-ways](https://github.com/Janvi25086/leetcodechallenge/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0072-edit-distance](https://github.com/Janvi25086/leetcodechallenge/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/Janvi25086/leetcodechallenge/tree/master/0087-scramble-string) |
+| [0091-decode-ways](https://github.com/Janvi25086/leetcodechallenge/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/Janvi25086/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
