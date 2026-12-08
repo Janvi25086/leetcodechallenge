@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Janvi25086/leetcodechallenge/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/Janvi25086/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Janvi25086/leetcodechallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/Janvi25086/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
 | [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Trie
 |  |
@@ -103,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Janvi25086/leetcodechallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Matrix
+|  |
+| ------- |
+| [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
 <!---LeetCode Topics End-->
