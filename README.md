@@ -12,12 +12,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Janvi25086/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Janvi25086/leetcodechallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
+| [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
 |  |
 | ------- |
 | [0135-candy](https://github.com/Janvi25086/leetcodechallenge/tree/master/0135-candy) |
+| [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 ## Bit Manipulation
 |  |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Janvi25086/leetcodechallenge/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
+| [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
 | [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Dynamic Programming
 |  |
@@ -109,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
+## Sorting
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
