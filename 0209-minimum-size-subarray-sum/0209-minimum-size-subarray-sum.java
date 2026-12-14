@@ -1,0 +1,30 @@
+
+class Solution {
+    public int minSubArrayLen(int target, int[] nums) {
+
+        int left = 0;
+        int sum = 0;
+        int minLength = Integer.MAX_VALUE;
+
+        for (int right = 0; right < nums.length; right++) {
+
+            // Expand the window
+            sum += nums[right];
+
+            // Shrink the window while sum >= target
+            while (sum >= target) {
+
+                minLength = Math.min(
+                    minLength,
+                    right - left + 1
+                );
+
+                sum -= nums[left];
+                left++;
+            }
+        }
+
+        // Return 0 if no valid subarray exists
+        return minLength == Integer.MAX_VALUE ? 0 : minLength;
+    }
+}
