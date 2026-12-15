@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Janvi25086/leetcodechallenge/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/Janvi25086/leetcodechallenge/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Janvi25086/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
+| [0213-house-robber-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0213-house-robber-ii) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Janvi25086/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/Janvi25086/leetcodechallenge/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0213-house-robber-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Trie
 |  |
