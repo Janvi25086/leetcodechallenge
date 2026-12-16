@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Janvi25086/leetcodechallenge/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Janvi25086/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0216-combination-sum-iii) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/Janvi25086/leetcodechallenge/tree/master/0093-restore-ip-addresses) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
+| [0216-combination-sum-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0216-combination-sum-iii) |
 ## Math
 |  |
 | ------- |
