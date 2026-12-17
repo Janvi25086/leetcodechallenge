@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Janvi25086/leetcodechallenge/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/Janvi25086/leetcodechallenge/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 ## Enumeration
 |  |
 | ------- |
@@ -161,4 +163,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Janvi25086/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+## Segment Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+## Ordered Set
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
