@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Janvi25086/leetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/Janvi25086/leetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 ## Enumeration
 |  |
 | ------- |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Janvi25086/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -192,4 +195,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
+## Bucket Sort
+|  |
+| ------- |
+| [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
