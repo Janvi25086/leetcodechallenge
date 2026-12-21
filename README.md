@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
+| [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/Janvi25086/leetcodechallenge/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
 | [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Trie
 |  |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
+| [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
 ## Sorting
 |  |
 | ------- |
