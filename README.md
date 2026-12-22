@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
+| [0228-summary-ranges](https://github.com/Janvi25086/leetcodechallenge/tree/master/0228-summary-ranges) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
