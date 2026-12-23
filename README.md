@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/Janvi25086/leetcodechallenge/tree/master/0228-summary-ranges) |
+| [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Janvi25086/leetcodechallenge/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/Janvi25086/leetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## String
 |  |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Janvi25086/leetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
+| [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -204,4 +207,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
