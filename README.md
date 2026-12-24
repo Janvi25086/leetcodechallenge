@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/Janvi25086/leetcodechallenge/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
+| [0274-h-index](https://github.com/Janvi25086/leetcodechallenge/tree/master/0274-h-index) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/Janvi25086/leetcodechallenge/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
+| [0274-h-index](https://github.com/Janvi25086/leetcodechallenge/tree/master/0274-h-index) |
 ## Enumeration
 |  |
 | ------- |
@@ -215,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/Janvi25086/leetcodechallenge/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
