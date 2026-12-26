@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/Janvi25086/leetcodechallenge/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0275-h-index-ii) |
+| [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -223,4 +224,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/Janvi25086/leetcodechallenge/tree/master/0274-h-index) |
+## Design
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
+## Iterator
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->
