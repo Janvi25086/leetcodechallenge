@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/Janvi25086/leetcodechallenge/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0275-h-index-ii) |
 | [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
+| [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0137-single-number-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Hash Table
 |  |
@@ -135,12 +137,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Janvi25086/leetcodechallenge/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Janvi25086/leetcodechallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Janvi25086/leetcodechallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Janvi25086/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0275-h-index-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
 ## Matrix
 |  |
 | ------- |
@@ -234,4 +238,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
