@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Janvi25086/leetcodechallenge/tree/master/0149-max-points-on-a-line) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/Janvi25086/leetcodechallenge/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Janvi25086/leetcodechallenge/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Janvi25086/leetcodechallenge/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/Janvi25086/leetcodechallenge/tree/master/0093-restore-ip-addresses) |
+| [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0216-combination-sum-iii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0216-combination-sum-iii) |
 ## Math
@@ -246,4 +249,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
