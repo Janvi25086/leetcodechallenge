@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0275-h-index-ii) |
 | [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
+| [0289-game-of-life](https://github.com/Janvi25086/leetcodechallenge/tree/master/0289-game-of-life) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0174-dungeon-game](https://github.com/Janvi25086/leetcodechallenge/tree/master/0174-dungeon-game) |
 | [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
+| [0289-game-of-life](https://github.com/Janvi25086/leetcodechallenge/tree/master/0289-game-of-life) |
 ## Sorting
 |  |
 | ------- |
@@ -257,4 +259,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
+## Simulation
+|  |
+| ------- |
+| [0289-game-of-life](https://github.com/Janvi25086/leetcodechallenge/tree/master/0289-game-of-life) |
 <!---LeetCode Topics End-->
