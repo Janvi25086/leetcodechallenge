@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/Janvi25086/leetcodechallenge/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Janvi25086/leetcodechallenge/tree/master/0149-max-points-on-a-line) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Janvi25086/leetcodechallenge/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Janvi25086/leetcodechallenge/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/Janvi25086/leetcodechallenge/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Janvi25086/leetcodechallenge/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0140-word-break-ii) |
 | [0179-largest-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0179-largest-number) |
@@ -255,10 +257,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/Janvi25086/leetcodechallenge/tree/master/0127-word-ladder) |
 ## Bidirectional Search
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/Janvi25086/leetcodechallenge/tree/master/0127-word-ladder) |
 ## Simulation
 |  |
 | ------- |
