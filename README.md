@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0284-peeking-iterator](https://github.com/Janvi25086/leetcodechallenge/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
 | [0289-game-of-life](https://github.com/Janvi25086/leetcodechallenge/tree/master/0289-game-of-life) |
+| [0300-longest-increasing-subsequence](https://github.com/Janvi25086/leetcodechallenge/tree/master/0300-longest-increasing-subsequence) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/Janvi25086/leetcodechallenge/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Janvi25086/leetcodechallenge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Janvi25086/leetcodechallenge/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/Janvi25086/leetcodechallenge/tree/master/0221-maximal-square) |
+| [0300-longest-increasing-subsequence](https://github.com/Janvi25086/leetcodechallenge/tree/master/0300-longest-increasing-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/Janvi25086/leetcodechallenge/tree/master/0583-delete-operation-for-two-strings) |
 ## Trie
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Janvi25086/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Janvi25086/leetcodechallenge/tree/master/0275-h-index-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Janvi25086/leetcodechallenge/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Janvi25086/leetcodechallenge/tree/master/0300-longest-increasing-subsequence) |
 ## Matrix
 |  |
 | ------- |
@@ -267,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0289-game-of-life](https://github.com/Janvi25086/leetcodechallenge/tree/master/0289-game-of-life) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Janvi25086/leetcodechallenge/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
